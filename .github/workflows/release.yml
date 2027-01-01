@@ -40,7 +40,7 @@ jobs:
           # Only main's cache: a tag's would be read by nothing else (670 MB each).
           save-if: ${{ github.ref == 'refs/heads/main' }}
       # `just` is not packaged in 22.04.
-      - uses: taiki-e/install-action@8cca0918f8471c33515202b73f56ab27f2bed283 # v2.87.29
+      - uses: taiki-e/install-action@501bf3595e5fdb7b77ce4ef5d2296dfecfe6602c # v2.91.3
         with:
           tool: just
 
