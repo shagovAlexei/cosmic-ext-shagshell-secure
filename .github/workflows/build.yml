@@ -30,7 +30,7 @@ jobs:
             libssl-dev \
             pkg-config
 
-      - uses: dtolnay/rust-toolchain@e2a55d2ffb04f378e9626c28d38b36d230d1e12f # stable
+      - uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # stable
         with:
           # Pinned by commit, the action can't read the toolchain from its ref: said here.
           toolchain: stable
